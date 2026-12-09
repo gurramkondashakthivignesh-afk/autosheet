@@ -1,4 +1,4 @@
-# autosheet
+
 set -e
 R=/home/claude/CaseWriter; P=$R/app/src/main/java/com/casewriter
 mkdir -p $P
